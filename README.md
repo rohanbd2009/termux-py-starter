@@ -39,7 +39,7 @@ pkg install -y git python openssh termux-api
 রিপোজিটরি প্রকাশ করার পর (অংশ ৫ দেখুন):
 
 ```bash
-git clone https://github.com/<আপনার-ইউজারনেম>/termux-py-starter.git
+git clone https://github.com/rohanbd2009/termux-py-starter.git
 cd termux-py-starter
 ```
 
@@ -134,7 +134,7 @@ cd termux-py-starter
 git init -b main
 git add -A
 git commit -m "Initial commit: Termux Python starter"
-git remote add origin https://github.com/<আপনার-ইউজারনেম>/termux-py-starter.git
+git remote add origin https://github.com/rohanbd2009/termux-py-starter.git
 git push -u origin main
 ```
 
@@ -153,7 +153,7 @@ cat ~/.ssh/id_ed25519.pub
 
 ```bash
 ssh -T git@github.com        # যাচাই: "Hi <user>! You have successfully authenticated"
-git remote add origin git@github.com:<আপনার-ইউজারনেম>/termux-py-starter.git
+git remote add origin git@github.com:rohanbd2009/termux-py-starter.git
 git push -u origin main
 ```
 
