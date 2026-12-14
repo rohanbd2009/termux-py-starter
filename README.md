@@ -89,7 +89,22 @@ git config --global user.name
 
 ## ৫. GitHub-এ রিপোজিটরি প্রকাশ (Public)
 
-### উপায় ১ — `gh` CLI (সবচেয়ে সহজ, টোকেন টাইপ করতে হয় না)
+### সবচেয়ে সহজ — `publish.sh` (একটি কমান্ড)
+
+```bash
+bash publish.sh
+```
+
+স্ক্রিপ্টটি নিজে থেকেই: গিট ইমেইল/নাম সেট করবে → `gh` ইনস্টল করবে → GitHub-এ লগইন
+নেবে (একবার) → **public** রিপোজিটরি তৈরি করবে → কোড push করবে → লিংক দেখাবে।
+
+নাম বা visibility বদলাতে চাইলে:
+
+```bash
+REPO_NAME=my-project VISIBILITY=private bash publish.sh
+```
+
+### উপায় ১ — `gh` CLI (ম্যানুয়াল কমান্ড, টোকেন টাইপ করতে হয় না)
 
 ```bash
 pkg install -y gh
