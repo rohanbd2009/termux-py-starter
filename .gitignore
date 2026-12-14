@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# ভার্চুয়াল এনভায়রনমেন্ট
+.venv/
+venv/
+env/
+
+# Termux / Android
+.selftest.tmp
+*.log
+
+# এডিটর
+.vscode/
+.idea/
+*.swp
+
+# অপারেটিং সিস্টেম
+.DS_Store
+Thumbs.db
+
+# গোপন তথ্য — কখনোই commit করবেন না
+.env
+.env.*
+*.pem
+id_rsa
+id_ed25519
